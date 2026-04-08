@@ -4,9 +4,11 @@
     <title>Result</title>
 </head>
 
-<body th:style="'background-color:' + ${color} + '; text-align:center; margin-top:100px;'">
+<body style="text-align:center; margin-top:100px;">
 
-<h1>Welcome to CSE</h1>
+<h1 th:style="'color:' + ${color} + ';'">
+    Welcome to CSE
+</h1>
 
 </body>
 </html>
